@@ -1,0 +1,67 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "francerankedtiertagger:font/modes/crystal.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE000"]
+    },
+    {
+      "type": "bitmap",
+      "file": "francerankedtiertagger:font/modes/sword.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "francerankedtiertagger:font/modes/uhc.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "francerankedtiertagger:font/modes/nethpot.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE003"]
+    },
+    {
+      "type": "bitmap",
+      "file": "francerankedtiertagger:font/modes/pot.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE004"]
+    },
+    {
+      "type": "bitmap",
+      "file": "francerankedtiertagger:font/modes/smp.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE005"]
+    },
+    {
+      "type": "bitmap",
+      "file": "francerankedtiertagger:font/modes/axe.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE006"]
+    },
+    {
+      "type": "bitmap",
+      "file": "francerankedtiertagger:font/modes/diasmp.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE007"]
+    },
+    {
+      "type": "bitmap",
+      "file": "francerankedtiertagger:font/modes/mace.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE008"]
+    }
+  ]
+}
