@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "francerankedtiertagger",
+  "version": "${version}",
+  "name": "FranceRanked Tier Tagger",
+  "description": "Affiche le tier le plus haut d'un joueur sur FranceRanked.fr à côté de son pseudo dans la tab list.",
+  "authors": [
+    "Celsius"
+  ],
+  "icon": "assets/francerankedtiertagger/icon.png",
+  "contact": {},
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "fr.tear.francerankedtiertagger.Francerankedtiertagger"
+    ],
+    "client": [
+      "fr.tear.francerankedtiertagger.FrancerankedtiertaggerClient"
+    ]
+  },
+  "mixins": [
+    "francerankedtiertagger.mixins.json",
+    {
+      "config": "francerankedtiertagger.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
